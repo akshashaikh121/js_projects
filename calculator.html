@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+
+    <style>
+        
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .calculator {
+            background: #6c6b6b;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            width: 280px;
+        }
+
+        .display {
+            width: 90%;
+            height: 50px;
+            font-size: 20px;
+            margin-bottom: 15px;
+            text-align: right;
+            padding: 10px;
+            border: 1px solid #9a9996;
+            border-radius: 6px;
+            background-color: #fdfcf6;
+        }
+
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        button {
+            padding: 15px;
+            font-size: 18px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            background: #e5e7eb;
+        }
+
+        button.plus {
+            background: #60a5fa;
+            color: white;
+        }
+
+        button.equal {
+            grid-column: span 2;
+            background: #34d399;
+            color: white;
+        }
+
+        button.clear {
+            background: #f87171;
+            color: white;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+
+
+<body data-bs-theme="dark">
+
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Navbar</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">slider</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="themeChanger.html">themechanger</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="js/window.html">window</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="calculator.html">calculater</a>
+          </li>
+        </ul>
+      </div>
+      <span onclick="themeHandler()" class="btn-dark border-dark btn-rounded btn"><i id="iconchange"
+          class="fa-solid fa-sun "></i></span>
+    </div>
+  </nav>
+    <div class="calculator">
+        <input type="text" class="display" id="display" >
+        <div class="buttons">
+            <button class="clear" onclick="clearBtn()">C</button>
+            <button onclick="addValue('/')">/</button>
+            <button onclick="addValue('*')">*</button>
+            <button onclick="addValue('-')">-</button>
+            <button onclick="addValue('7')">7</button>
+            <button onclick="addValue('8')">8</button>
+            <button onclick="addValue('9')">9</button>
+            <button onclick="addValue('+')" class="plus">+</button>
+            <button onclick="addValue('4')">4</button>
+            <button onclick="addValue('5')">5</button>
+            <button onclick="addValue('6')">6</button>
+            <button onclick="addValue('0')">0</button>
+            <button onclick="addValue('1')">1</button>
+            <button onclick="addValue('2')">2</button>
+            <button onclick="addValue('3')">3</button>
+            <button class="equal" onclick="calculate()">=</button>
+        </div>
+    </div>
+
+    <script>
+        let input = document.getElementById("display");
+
+        input.value = " ";
+        function addValue(a) {
+            input.value += a;
+        }
+        function clearBtn(){
+            input.value = " ";
+        }
+    
+        function calculate() {
+            input.value = eval(input.value);
+
+        }
+    </script>
+</body>
+
+</html>
+

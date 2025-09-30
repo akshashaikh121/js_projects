@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> js practice</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+
+  <link rel="stylesheet" href="css/style.css">
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body data-bs-theme="dark">
+
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Navbar</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">slider</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="themeChanger.html">themechanger</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="js/window.html">window</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="calculator.html">calculater</a>
+          </li>
+        </ul>
+      </div>
+      <span onclick="themeHandler()" class="btn-dark border-dark btn-rounded btn"><i id="iconchange"
+          class="fa-solid fa-sun "></i></span>
+    </div>
+  </nav>
+
+
+  <!-- ================ slider ===================== -->
+
+  <div class="slide">
+    <img id="slider" src="img/w-1.jpg" alt="">
+    <div class="btn-container">
+      <button onclick="previousSlide()" class="btn  text-light fs-3 rounded-circle "><i
+          class="fa-solid fa-angle-left"></i></button>
+      <button onclick="nextSlideHandler()" class="btn text-light fs-3 rounded-circle "><i
+          class="fa-solid fa-angle-right"></i></button>
+    </div>
+  </div>
+
+
+  <!-- <div class="d-flex align-items-center justify-content-center">
+    <button onclick="clickHandler()" class="btn"> Click Here</button>
+  </div>
+
+  <div id="formID"></div> -->
+
+
+  <div id="formBtn" class="d-flex align-items-center justify-content-center my-3">
+    <button onclick="clickHandler()" id="formBtn" class="btn">Click Here</button>
+  </div>
+
+  <!-- Container where form will be injected -->
+  <div id="formContainer"></div>
+  <script>
+
+
+    // let slide = document.getElementById("slider")
+
+
+    // for (var i = images[0]; i <= images[images.length - 1], i++;) {
+    //   slide.document.setAttribute("src", "i")
+    // }
+
+
+    //   for (var i =images[images.length - 1], i = images[0], i--)  {
+    //     slide.document.setAttribute("src", "i")
+    //   }
+    //  }
+
+
+  </script>
+
+
+  <script src="js/coustom.js"></script>
+
+
+  <!-- <div class="slider">
+    <img src="img/w-1.jpg" alt="">
+  </div>
+  <div onclick="slideHandler" class="btn p-2 rounded-circle"> > </div>
+
+
+
+
+    const img = document.getElementsByTagName("img");
+    function slideHandler() {
+      img.setAttribute("src", "img/w-10.jpg");
+    }
+  </script> -->
+  <!-- 
+  <div class="slider d-flex">
+    <img id="slider-img" src="img/w-1.jpg" alt="">
+  </div>
+  <div onclick="slideHandler()" class="btn p-4 fs-2 text-danger bg-info rounded-circle"> > </div>
+
+
+  <script src="js/coustom.js"></script>
+  <script>
+
+    const img = document.getElementsById("slider-img");
+    function slideHandler() {
+      img.setAttribute("src" , "img/w-10.jpg");
+    }
+  </script> -->
+
+
+</body>
+
+</html>

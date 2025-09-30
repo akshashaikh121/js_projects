@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThemeChanger</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        .div {
+            height: 500px;
+            width: 500px;
+            box-shadow: 0px 0px 10px #072c13;
+            margin: 50px;
+
+        }
+
+        .red {
+            background: linear-gradient(to bottom right, rgb(209, 22, 22), rgb(234, 54, 54), rgb(74, 1, 1));
+            /* box-shadow: 0px 0px 10px red; */
+        }
+
+        .green {
+            background: linear-gradient(to bottom right, #f0f4ed, #bfd8c1, #4e7e5d);
+            /* box-shadow: 0px 0px 20px green; */
+        }
+
+        button {
+            border: none;
+        }
+
+        .blue {
+            background: linear-gradient(to bottom right, #74bbf2, #21568e, #04085a);
+            /* box-shadow: 0px 0px 20px blue; */
+        }
+
+        .peach {
+                background: linear-gradient(to bottom right, rgb(207, 163, 126), peachpuff, rgb(214, 175, 142));
+            /* box-shadow: 0px 0px 20px peachpuff; */
+        }
+
+        .div .peachpuff {
+            background-color: peachpuff !important;
+        }
+
+        body {
+            background: linear-gradient(135deg, #e1efd6, #bfd8c1, #4e7e5d);
+            background-size: cover;
+        }
+    </style>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+
+<body data-bs-theme="dark">
+
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Navbar</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">slider</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="themeChanger.html">themechanger</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="js/window.html">window</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="calculator.html">calculater</a>
+          </li>
+        </ul>
+      </div>
+      <span onclick="themeHandler()" class="btn-dark border-dark btn-rounded btn"><i id="iconchange"
+          class="fa-solid fa-sun "></i></span>
+    </div>
+  </nav>
+    
+    <div id="mainContainer" class="div ">
+        <div class="m-3 pt-2">
+            <button onclick="greenThemeHandler()" id="green" class="btn green rounded-circle p-2"></button>
+            <button onclick="redThemeHandler()" id="red" class="btn red  rounded-circle p-2 "></button>
+            <button onclick="blueThemeHandler()" id="blue" class="btn blue rounded-circle p-2 "></button>
+            <button onclick="peachThemeHandler()" id="peach" class="btn rounded-circle p-2 peach"></button>
+        </div>
+
+
+    </div>
+
+    <script>
+
+        let div = document.getElementById("mainContainer")
+        function redThemeHandler() {
+            div.classList.add("red")
+            div.classList.remove("green")
+            div.classList.remove("peach")
+            div.classList.remove("blue")
+        }
+        function greenThemeHandler() {
+            div.classList.add("green")
+            div.classList.remove("red")
+            div.classList.remove("peach")
+            div.classList.remove("blue")
+
+        } function blueThemeHandler() {
+            div.classList.add("blue")
+            div.classList.remove("red")
+            div.classList.remove("peach")
+            div.classList.remove("green")
+        } function peachThemeHandler() {
+            div.classList.add("peach")
+            div.classList.remove("red")
+            div.classList.remove("green")
+            div.classList.remove("blue")
+        }
+    </script>
+
+</body>
+
+</html>

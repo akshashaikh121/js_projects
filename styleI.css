@@ -1,0 +1,49 @@
+.card img {
+    width: 100px !important;
+    height: 150px;
+}
+
+.sub-div h1 {
+    font-size: 48px;
+    text-transform: uppercase;
+}
+
+.card {
+    border: none !important;
+
+}
+
+.main {
+    border-bottom: 1px solid rgb(152, 152, 152) !important;
+    border-radius: 0px;
+}
+
+.sub-div-II h3 {
+    font-size: 28px;
+    text-transform: uppercase;
+}
+
+.sub-div p {
+    width: 650px;
+    margin-top: 10px;
+}
+
+.sub-div {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.main-container {
+    margin: 100px;
+    gap: 20px;
+}
+
+.main-container .sub-div img {
+    width: 650px;
+    height: 350px;
+}
+
+span {
+    color: rgb(136, 136, 137);
+}
